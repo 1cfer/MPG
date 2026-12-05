@@ -1,0 +1,40 @@
+{
+  "modelo": "KNN",
+  "objetivo": "mpg",
+  "columnas_entrada": [
+    "horsepower",
+    "weight",
+    "acceleration",
+    "model_year",
+    "origin"
+  ],
+  "numericas": [
+    "horsepower",
+    "weight",
+    "acceleration",
+    "model_year"
+  ],
+  "categoricas": [
+    "origin"
+  ],
+  "origenes": [
+    "europe",
+    "japan",
+    "usa"
+  ],
+  "anios": [
+    1970,
+    1982
+  ],
+  "preparacion": [
+    "StandardScaler",
+    "KNNImputer",
+    "OneHotEncoder"
+  ],
+  "balanceo": "No aplica: regresión",
+  "hiperparametros": {
+    "modelo__metric": "manhattan",
+    "modelo__n_neighbors": 13,
+    "modelo__weights": "distance"
+  }
+}
